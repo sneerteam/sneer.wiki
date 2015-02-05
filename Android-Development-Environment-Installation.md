@@ -1,6 +1,4 @@
-##Welcome to the Sneer wiki!
-
-Make yourself an android developer for sneer by following the steps on your operating system
+Become a Sneer developer by following these steps on your operating system
 
 |  **Steps**   |  **Ubuntu**  |   **Mac**    |  **Windows** | 
 |--------------|--------------|--------------|--------------|
@@ -13,4 +11,3 @@ Make yourself an android developer for sneer by following the steps on your oper
 
 
 
- 
