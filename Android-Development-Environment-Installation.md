@@ -31,7 +31,7 @@
 
 * Clone the [Sneer repository](https://github.com/sneerteam/sneer).
 * Open Sneer in Android Studio as a Non Android Studio Project.
-* Run an Emulator setted with an API up to 16. (We recommend the 4.4.4 API 19)
+* Run an Emulator setted with an API above 16. (We recommend the 4.4.4 API 19)
 * Run Sneer on it, as module "android-main".
 
 #Enjoy!
