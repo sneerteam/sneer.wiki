@@ -1,7 +1,7 @@
 ###Installing Android Studio
-* Download and install [_Oracle JDK_](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (if you use OpenJDK Android Studio will be very slow)
+* Download and install [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (if you use OpenJDK Android Studio will be very slow)
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
-* Download and install [_Android Studio_ and _SDK tools_](http://developer.android.com/sdk/index.html)
+* Download and install [Android Studio and SDK tools](http://developer.android.com/sdk/index.html)
 * Set the [Android Studio enviroment variables](https://spring.io/guides/gs/android/)
 
 ###Setting Emulator
