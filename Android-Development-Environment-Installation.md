@@ -11,10 +11,10 @@
 
 1. Download [Genymotion VM](https://www.genymotion.com/#!/download)
 * Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
-* Flash it on your emulator. (drag and drop the archive on your emulator and install)
+* Flash it on your emulator. (drag and drop the archive on an emulator running and install)
 * Reboot your emulator. (_adb reboot_ on your terminal)
 * Download the correct GApps for your Android version. You can find some of them in [this link](https://gist.github.com/wbroek/9321145).
-* Flash it as before and Reboot your emulator.
+* Flash it and Reboot your emulator, as before.
 * In order to correct a bug on Google Play Services crashing, add an Google Account by following the 8 to 14 steps from [this tutorial](http://goo.gl/dnzoug)
 
 **Android Emulator**
