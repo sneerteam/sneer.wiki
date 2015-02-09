@@ -1,12 +1,24 @@
-Become a Sneer developer by following these steps on your operating system
+##Set your IDE for Sneer Development
 
-|  **Steps**   |  **Ubuntu**  |   **Mac**    |  **Windows** | 
-|--------------|--------------|--------------|--------------|
-| Download and install [_Oracle JDK_](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) ( if you use OpenJDK Android Studio will be very slow)                    ||||
-| Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)                         ||||
-| Download and install [_Android Studio_ and _SDK tools_](http://developer.android.com/sdk/index.html)            ||||
-| Set the [Android Studio enviroment variables](https://spring.io/guides/gs/android/)             ||||
-| Clone the Sneer [repository](https://github.com/sneerteam/sneer)                                |||| 
+###Steps
+1. Download and install [_Oracle JDK_](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (if you use OpenJDK Android Studio will be very slow)
+2. Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
+3. Download and install [_Android Studio_ and _SDK tools_](http://developer.android.com/sdk/index.html)
+4. Set the [Android Studio enviroment variables](https://spring.io/guides/gs/android/)
+
+###Setting Emulator
+**Genymotion**
+
+1. Download [Genymotion VM](https://www.genymotion.com/#!/download)
+* Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
+* Flash it on your emulator. (drag and drop the archive on your emulator and install)
+* Reboot your emulator. (_adb reboot_ on your terminal)
+* Download the correct GApps for your Android version. You can find some of them in [this link](https://gist.github.com/wbroek/9321145).
+* Flash it as before and Reboot your emulator.
+* In order to correct a bug on Google Play Services crashing, add an Google Account by following the 8 to 14 steps from [this tutorial](http://goo.gl/dnzoug)
+
+**Android Emulator**
 
 
+###Running Sneer
 
