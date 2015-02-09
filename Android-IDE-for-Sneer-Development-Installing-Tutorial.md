@@ -18,7 +18,9 @@
 * In order to correct a bug on Google Play Services crashing, add a Google Account to your emulator and update the services. You can follow the 8 to 14 steps from [this tutorial](http://goo.gl/dnzoug).
 
 **Android Emulator**
+* Android AVD:
 
+![](http://i.imgur.com/7WmcaJK.png)
 
 ###Running Sneer
 
