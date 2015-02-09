@@ -1,15 +1,13 @@
-##Set your IDE for Sneer Development
-
 ###Installing Android Studio
-1. Download and install [_Oracle JDK_](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (if you use OpenJDK Android Studio will be very slow)
-2. Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
-3. Download and install [_Android Studio_ and _SDK tools_](http://developer.android.com/sdk/index.html)
-4. Set the [Android Studio enviroment variables](https://spring.io/guides/gs/android/)
+* Download and install [_Oracle JDK_](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (if you use OpenJDK Android Studio will be very slow)
+* Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
+* Download and install [_Android Studio_ and _SDK tools_](http://developer.android.com/sdk/index.html)
+* Set the [Android Studio enviroment variables](https://spring.io/guides/gs/android/)
 
 ###Setting Emulator
 **Genymotion**
 
-1. Download [Genymotion VM](https://www.genymotion.com/#!/download)
+* Download [Genymotion VM](https://www.genymotion.com/#!/download)
 * Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
 * Flash it on your emulator. (drag and drop the archive on an emulator running and install)
 * Reboot your emulator. (_adb reboot_ on your terminal)
