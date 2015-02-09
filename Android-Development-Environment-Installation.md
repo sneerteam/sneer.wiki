@@ -1,6 +1,6 @@
 ##Set your IDE for Sneer Development
 
-###Steps
+###Installing Android Studio
 1. Download and install [_Oracle JDK_](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (if you use OpenJDK Android Studio will be very slow)
 2. Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 3. Download and install [_Android Studio_ and _SDK tools_](http://developer.android.com/sdk/index.html)
