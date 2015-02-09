@@ -22,5 +22,9 @@
 
 ![](http://i.imgur.com/7WmcaJK.png)
 
+> **Fastening your AVD Emulator**
+* Steps
+* Here
+
 ###Running Sneer
 
