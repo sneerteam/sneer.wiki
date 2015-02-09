@@ -15,7 +15,7 @@
 * Reboot your emulator. (_adb reboot_ on your terminal)
 * Download the correct GApps for your Android version. You can find some of them in [this link](https://gist.github.com/wbroek/9321145).
 * Flash it and Reboot your emulator, as before.
-* In order to correct a bug on Google Play Services crashing, add an Google Account by following the 8 to 14 steps from [this tutorial](http://goo.gl/dnzoug)
+* In order to correct a bug on Google Play Services crashing, add an Google Account by following the 8 to 14 steps from [this tutorial](http://goo.gl/dnzoug).
 
 **Android Emulator**
 
