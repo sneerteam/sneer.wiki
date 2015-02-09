@@ -8,6 +8,8 @@
 **Genymotion**
 
 * Download [Genymotion VM](https://www.genymotion.com/#!/download)
+
+> **Adding Google Play Services**
 * Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
 * Flash it on your emulator. (drag and drop the archive on an emulator running and install)
 * Reboot your emulator. (_adb reboot_ on your terminal)
