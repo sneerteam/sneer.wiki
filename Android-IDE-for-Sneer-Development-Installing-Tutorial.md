@@ -23,8 +23,8 @@
 ![](http://i.imgur.com/7WmcaJK.png)
 
 > **Fastening your AVD Emulator**
-* Steps
-* Here
+* For any operating system you can find help [here](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
+
 
 ###Running Sneer
 
