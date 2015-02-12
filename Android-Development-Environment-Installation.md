@@ -10,7 +10,7 @@
 
 ![](http://i.imgur.com/7WmcaJK.png)
 
-> **Accelerating your AVD Emulator**
+> **Accelerating your AVD Emulator** (optional)
 * For any operating system follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
 
 
@@ -19,9 +19,7 @@
 * Download [Genymotion VM](https://www.genymotion.com/#!/download)
 
 > **Adding Google Play Services** (optional)
-
 _Sneer runs without Google Play Services. A few features like using google maps will not be available._
-
 * Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
 * Flash it on your emulator. (drag and drop the archive on an emulator running and install)
 * Reboot your emulator. (run _adb reboot_)
