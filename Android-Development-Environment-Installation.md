@@ -35,7 +35,7 @@ _Sneer runs without Google Play Services. A few features like using google maps 
 ###Running Sneer
 
 * Clone the [Sneer repository](https://github.com/sneerteam/sneer).
-* Open Sneer in Android Studio as a Non Android Studio Project.
+* Import Sneer in Android Studio as a Non Android Studio Project.
 * Run an Emulator set with an API above 16. (We recommend the 4.4.4 API 19)
 * Run Sneer on it, as module "android-main".
 
