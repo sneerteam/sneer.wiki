@@ -4,16 +4,16 @@
 * Download and install [Android Studio and SDK tools](http://developer.android.com/sdk/index.html)
 * Set the Android Studio enviroment variables:
 
-        Run on your terminal:
+        
           Mac OS X:
-           export ANDROID_HOME=/<installation location>/android-sdk-macosx
-           export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+           ANDROID_HOME=/<installation location>/android-sdk-macosx
+           PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
           Linux:
-           export ANDROID_HOME=/<installation location>/android-sdk-linux
-           export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+           ANDROID_HOME=/<installation location>/android-sdk-linux
+           PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
           Windows:
-           set ANDROID_HOME=C:\<installation location>\android-sdk-windows
-           set PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
+           ANDROID_HOME=C:\<installation location>\android-sdk-windows
+           PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
 ###Setting Up Emulator
 
