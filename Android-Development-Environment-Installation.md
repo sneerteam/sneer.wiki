@@ -2,7 +2,18 @@
 * Download and install [Oracle JDK 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (if you use OpenJDK Android Studio will be very slow)
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 * Download and install [Android Studio and SDK tools](http://developer.android.com/sdk/index.html)
-* Set the [Android Studio enviroment variables](https://spring.io/guides/gs/android/)
+* Set the Android Studio enviroment variables:
+
+        Run on your terminal:
+          Mac OS X:
+           export ANDROID_HOME=/<installation location>/android-sdk-macosx
+           export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+          Linux:
+           export ANDROID_HOME=/<installation location>/android-sdk-linux
+           export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+          Windows:
+           set ANDROID_HOME=C:\<installation location>\android-sdk-windows
+           set PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
 ###Setting Up Emulator
 
