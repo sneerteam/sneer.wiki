@@ -22,7 +22,7 @@
 
 ![](http://i.imgur.com/7WmcaJK.png)
 
-> **Accelerating your AVD Emulator** (optional)
+> **Accelerating your AVD Emulator** (it will be VERY slow by default)
 * For any operating system follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
 
 
