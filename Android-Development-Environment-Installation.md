@@ -16,7 +16,7 @@
            ANDROID_HOME=C:\<installation location>\android-sdk-windows
            PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
-> The Linux operating system must have a file in /etc/profile.d to set permanent variables , search for [system-wide environment variables on Linux](https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables) 
+> [Help with environment variables on Linux](https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables) 
 
 ###Setting Up Emulator
 
