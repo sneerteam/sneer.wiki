@@ -2,7 +2,7 @@
 * Download and install [Oracle JDK 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (if you use OpenJDK Android Studio will be very slow)
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 * Download and install [Android Studio and SDK tools](http://developer.android.com/sdk/index.html)
-* Set the Android Studio enviroment variables:
+* Set the Android Studio environment variables:
 
         
           Mac OS X:
