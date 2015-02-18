@@ -3,7 +3,6 @@
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 * Download and install [Android Studio and SDK tools](http://developer.android.com/sdk/index.html)
 * Set the Android Studio environment variables:
-
         
           Mac OS X:
            ANDROID_HOME=/<installation location>/android-sdk-macosx
@@ -11,7 +10,6 @@
           Linux:
            ANDROID_HOME=/<installation location>/android-sdk-linux
            PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
-           [Help](https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables) 
           Windows:
            ANDROID_HOME=C:\<installation location>\android-sdk-windows
            PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
