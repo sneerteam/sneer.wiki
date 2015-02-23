@@ -14,7 +14,7 @@
            ANDROID_HOME=C:\<installation location>\android-sdk-windows
            PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
-> [Help with environment variables on Linux](https://help.ubuntu.com/community/EnvironmentVariables) 
+> [Help with environment variables on Linux](https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables) 
 
 ###Setting Up the Android Emulator
 
