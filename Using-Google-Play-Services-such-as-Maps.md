@@ -10,5 +10,5 @@ We have not tried Google Play Services on an AVD yet. If you do, please send us 
 * Flash it onto your emulator (drag and drop the archive onto a running emulator).
 * Reboot your emulator (run _adb reboot_).
 * Download the correct GApps for your Android version. You can find some of them [here](https://gist.github.com/wbroek/9321145).
-* Flash it and Reboot your emulator, as before.
+* Flash it and reboot your emulator, as before.
 * In order to prevent Google Play Services from crashing, add a Google Account to your emulator and update the services (steps 8 to 14 in [this tutorial](http://goo.gl/dnzoug)).
