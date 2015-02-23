@@ -1,3 +1,5 @@
+Klaus is editing. Please wait...
+
 ###Installing Android Studio
 * Download and install [Oracle JDK 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (if you use OpenJDK Android Studio will be very slow)
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
@@ -18,12 +20,14 @@
 
 ###Setting Up Emulator
 
-**Option 1: Android AVD Included in Android Studio**
+**Android Virtual Devices (AVDs) Included in Android Studio**
 
 ![](http://i.imgur.com/7WmcaJK.png)
 
-> **Accelerating your AVD Emulator** (it will be VERY slow by default)
-* For any operating system follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
+> **Accelerating your AVD Emulator**
+* It will be VERY, VERY slow by default. To accelerate it, follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
+
+(From here up, I believe the instructions are OK. From here down, I believe the instructions need to be much more specific. Klaus)
 
 
 **Option 2: Genymotion**
