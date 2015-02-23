@@ -2,7 +2,7 @@ Sneer runs without Google Play Services but a few features like using Google Map
 
 ### Option 1: Android SDK Emulator (AVD)
 
-We have not tried this yet. If you do, please contribute the instructions here.
+We have not tried Google Play Services on an AVD yet. If you do, please send us the instructions to add here.
 
 ### Option 2: Genymotion Emulator
 * Install [Genymotion](https://www.genymotion.com/#!/download)
