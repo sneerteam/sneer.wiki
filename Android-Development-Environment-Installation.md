@@ -16,6 +16,10 @@
            ANDROID_HOME=<Android SDK install path>
            PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
+###Installing additional packages in the Android SDK
+* Open the SDK Manager in the Android SDK installation folder
+* Select and install "Android SDK Build-tools" revision 21.1.1
+
 ###Setting Up the Android Emulator
 
 **Android Virtual Devices (AVDs) Included in Android Studio**
