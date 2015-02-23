@@ -3,7 +3,7 @@
 We have not tried this yet. If you do, please contribute the instructions here.
 
 ### Option 2: Genymotion Emulator
-* Install Genymotion
+* Install [Genymotion](https://www.genymotion.com/#!/download)
 * Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
 * Flash it on your emulator. (drag and drop the archive on an emulator running and install)
 * Reboot your emulator. (run _adb reboot_)
