@@ -1,1 +1,2 @@
-Get in touch: [Sneer Website](http://sneer.me) and [Mailing List](https://groups.google.com/forum/#!forum/sneer-announce) (important announcements only)
+Sneer Website: http://sneer.me
+Mailing list for Major Sneer Announcements: https://groups.google.com/forum/#!forum/sneer-announce
