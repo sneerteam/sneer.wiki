@@ -1,1 +1,4 @@
-Welcome to the sneer wiki!
+Welcome to the sneer wiki.
+
+Major pages:
+* [[Android Development Environment Installation]]
