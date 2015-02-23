@@ -7,13 +7,13 @@
 * Set the Android environment variables:
         
           Mac OS X:
-           ANDROID_HOME=/<installation location>/android-sdk-macosx
+           ANDROID_HOME=<Android SDK install path>
            PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
           Linux:
-           ANDROID_HOME=/<installation location>/android-sdk-linux
+           ANDROID_HOME=<Android SDK install path>
            PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
           Windows:
-           ANDROID_HOME=C:\<installation location>\android-sdk-windows
+           ANDROID_HOME=<Android SDK install path>
            PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
 ###Setting Up the Android Emulator
