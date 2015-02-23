@@ -1,2 +1,1 @@
-* Sneer Website: http://sneer.me
-* Mailing list for Major Sneer Announcements: https://groups.google.com/forum/#!forum/sneer-announce
+Visit the [Sneer Website](http://sneer.me) and subscribe to our [Major Announcements List](https://groups.google.com/forum/#!forum/sneer-announce).
