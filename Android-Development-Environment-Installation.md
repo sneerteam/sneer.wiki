@@ -29,24 +29,24 @@ Klaus is still editing (Monday 2015/FEB/23). Please wait...
 
 Sneer will also work with other emulators such as [Genymotion](https://www.genymotion.com/#!/download).
 
-(From here up, I believe the instructions are OK. From here down, I believe some instructions need to be much more specific/detailed. Klaus)
 
 (Do I need to download stuff using the SDK Manager?)
+
 
 ###Running Sneer
 
 * Clone the [Sneer repository](https://github.com/sneerteam/sneer).
-* Import Sneer in Android Studio as a "Non-Android Studio Project". (Sneer is a gradle project)
-How?
+* Sneer is a Gradle project. Import it in Android Studio as a "Non-Android Studio Project".
+(How?)
 * Run an Emulator set with an API 16 or above.
-How?
+(How?)
 * Edit run configurations set with module "android-main".
-How??
+(How??)
 * Run Sneer in the Emulator.
-How?
+(How?)
 
 ###Optional: Adding Google Play Services such as Maps
-_Sneer runs without Google Play Services but a few features like using google maps will not be available._
+Sneer runs without Google Play Services but a few features like using google maps will not be available.
 * Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
 * Flash it on your emulator. (drag and drop the archive on an emulator running and install)
 * Reboot your emulator. (run _adb reboot_)
