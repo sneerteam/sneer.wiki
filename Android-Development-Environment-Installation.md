@@ -4,7 +4,7 @@
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 * Download and install [Android Studio](http://developer.android.com/sdk/index.html)
  * when asked, choose to also install the Android SDK
-* Set the Android Studio environment variables:
+* Set the Android environment variables:
         
           Mac OS X:
            ANDROID_HOME=/<installation location>/android-sdk-macosx
