@@ -3,7 +3,7 @@
 * For Linux users: When setting environment variables below, use [system-wide environment variables](https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables) 
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 * Download and install [Android Studio](http://developer.android.com/sdk/index.html)
-** when asked, choose to also install the Android SDK
+ * when asked, choose to also install the Android SDK
 * Set the Android Studio environment variables:
         
           Mac OS X:
