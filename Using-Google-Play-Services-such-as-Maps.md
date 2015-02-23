@@ -1,3 +1,5 @@
+Sneer runs without Google Play Services but a few features like using google maps will not be available. If you want them on your emulator, here are the instructions:
+
 ### Option 1: Android SDK Emulator (AVD)
 
 We have not tried this yet. If you do, please contribute the instructions here.
