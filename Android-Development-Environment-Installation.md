@@ -27,15 +27,26 @@ Klaus is editing. Please wait...
 > **Accelerating your AVD Emulator**
 * It will be VERY, VERY slow by default. To accelerate it, follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
 
-(From here up, I believe the instructions are OK. From here down, I believe the instructions need to be much more specific. Klaus)
+Sneer will also work with other emulators such as [Genymotion](https://www.genymotion.com/#!/download).
 
+(From here up, I believe the instructions are OK. From here down, I believe some instructions need to be much more specific/detailed. Klaus)
 
-**Option 2: Genymotion**
+(Do I need to download stuff using the SDK Manager?)
 
-* Download [Genymotion VM](https://www.genymotion.com/#!/download)
+###Running Sneer
 
-> **Adding Google Play Services** (optional)
-_Sneer runs without Google Play Services. A few features like using google maps will not be available._
+* Clone the [Sneer repository](https://github.com/sneerteam/sneer).
+* Import Sneer in Android Studio as a "Non-Android Studio Project". (Sneer is a gradle project)
+How?
+* Run an Emulator set with an API 16 or above.
+How?
+* Edit run configurations set with module "android-main".
+How??
+* Run Sneer in the Emulator.
+How?
+
+###Optional: Adding Google Play Services such as Maps
+_Sneer runs without Google Play Services but a few features like using google maps will not be available._
 * Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
 * Flash it on your emulator. (drag and drop the archive on an emulator running and install)
 * Reboot your emulator. (run _adb reboot_)
@@ -43,15 +54,5 @@ _Sneer runs without Google Play Services. A few features like using google maps 
 * Flash it and Reboot your emulator, as before.
 * In order to correct a bug on Google Play Services crashing, add a Google Account to your emulator and update the services. You can follow the 8 to 14 steps from [this tutorial](http://goo.gl/dnzoug).
 
-
-
-
-###Running Sneer
-
-* Clone the [Sneer repository](https://github.com/sneerteam/sneer).
-* Import Sneer in Android Studio as a "Non-Android Studio Project". (Sneer is a gradle project)
-* Run an Emulator set with an API 16 or above.
-* Edit run configurations set with module "android-main".
-* Run Sneer in the Emulator.
 
 #Enjoy!
