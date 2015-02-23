@@ -18,16 +18,16 @@ Klaus is still editing (Monday 2015/FEB/23). Please wait...
 
 > [Help with environment variables on Linux](https://help.ubuntu.com/community/EnvironmentVariables) 
 
-###Setting Up Emulator
+###Setting Up the Android Emulator
 
 **Android Virtual Devices (AVDs) Included in Android Studio**
 
 ![](http://i.imgur.com/7WmcaJK.png)
 
 > **Accelerating your AVD Emulator**
-* It will be VERY, VERY slow by default. To accelerate it, follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
+* It will be VERY, VERY slow by default. To accelerate it significantly, follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
 
-Sneer will also work with other emulators such as [Genymotion](https://www.genymotion.com/#!/download).
+Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) work too.
 
 
 (Do I need to download stuff using the SDK Manager?)
@@ -46,13 +46,7 @@ Sneer will also work with other emulators such as [Genymotion](https://www.genym
 (How?)
 
 ###Optional: Adding Google Play Services such as Maps
-Sneer runs without Google Play Services but a few features like using google maps will not be available.
-* Download [Genymotion ARM translation](http://filetrip.net/dl?4SUOrdcMRv)
-* Flash it on your emulator. (drag and drop the archive on an emulator running and install)
-* Reboot your emulator. (run _adb reboot_)
-* Download the correct GApps for your Android version. You can find some of them in [this link](https://gist.github.com/wbroek/9321145).
-* Flash it and Reboot your emulator, as before.
-* In order to correct a bug on Google Play Services crashing, add a Google Account to your emulator and update the services. You can follow the 8 to 14 steps from [this tutorial](http://goo.gl/dnzoug).
+Sneer runs without Google Play Services but a few features like using google maps will not be available. If you really, really want them, follow [[these instructions|Adding Google Play Services such as Maps]].
 
 
 #Enjoy!
