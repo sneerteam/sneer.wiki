@@ -1,5 +1,3 @@
-Klaus is still editing (Monday 2015/FEB/23). Please wait...
-
 ###Installing Android Studio
 * Download and install [Oracle JDK 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (if you use OpenJDK Android Studio will be very slow)
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
@@ -46,7 +44,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 (How?)
 
 ###Optional: Adding Google Play Services such as Maps
-Sneer runs without Google Play Services but a few features like using google maps will not be available. If you really, really want them, follow [[these instructions|Adding Google Play Services such as Maps]].
+Sneer runs without Google Play Services but a few features like using google maps will not be available. If you really, really want them, follow [[these instructions|Using Google Play Services such as Maps]].
 
 
 #Enjoy!
