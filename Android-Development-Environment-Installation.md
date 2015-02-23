@@ -38,8 +38,9 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 ###Running Sneer
 
 * Clone the [Sneer repository](https://github.com/sneerteam/sneer).
-* Sneer is a Gradle project. Import it in Android Studio as a "Non-Android Studio Project".
-(How? What file? build.gradle? Which one?)
+* Sneer is a Gradle project. Import it in Android Studio
+ * use the Quick Start dialog, or select File > Import Project...
+ * select the sneer project root folder (where build.gradle and gradle.properties are)
 * Start an Emulator with an Android API 16 or above.
 (How?)
 * Edit run configurations set with module "android-main".
