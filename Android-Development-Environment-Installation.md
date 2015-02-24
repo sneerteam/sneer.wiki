@@ -18,7 +18,7 @@
 
 ###Installing additional packages in the Android SDK
 * Open the SDK Manager in the Android SDK installation folder
-* Select and install "Android SDK Build-tools" revision 21.1.1
+* Select and install "Android SDK Build-tools" revision 19.1
 
 ###Setting Up the Android Emulator
 
@@ -41,7 +41,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 * Sneer is a Gradle project. Import it in Android Studio
  * use the Quick Start dialog, or select File > Import Project...
  * select the sneer project root folder (where build.gradle and gradle.properties are)
-* Start an Emulator with an Android API 16 to 21.
+* Start an Emulator with an Android API 16 to 19.
 (How?)
 * Edit run configurations set with module "android-main".
 (How??)
