@@ -44,7 +44,8 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 * Start an Emulator with an Android API 16 to 19.
 (How?)
 * Edit run configurations set with module "android-main".
-(How??)
+ * Select the button "Run/Debug Configuration" then select the "android.main" option.
+ *![](http://imgur.com/RacOFHi)
 * Run Sneer in the Emulator.
 (How?)
 
