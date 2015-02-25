@@ -1,7 +1,7 @@
 ###Installing Android Studio
 * Download and install [Oracle JDK 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (if you use OpenJDK, Android Studio will be very slow)
 * Set the [JDK environment variables](http://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
- * For Linux users: When setting environment variables, use [system-wide environment variables] https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables) 
+ * For Linux users: When setting environment variables, use [system-wide environment variables] (https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables) 
 * Download and install [Android Studio](http://developer.android.com/sdk/index.html)
  * when asked, choose to also install the Android SDK
 * Set the Android environment variables:
