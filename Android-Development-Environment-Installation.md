@@ -45,7 +45,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 (How?)
 * Edit run configurations set with module "android-main".
  * Select the button "Run/Debug Configuration" then select the "android.main" option.
- * ![](http://imgur.com/RacOFHi)
+ * ![](http://i.imgur.com/RacOFHi.png)
 * Run Sneer in the Emulator.
 (How?)
 
