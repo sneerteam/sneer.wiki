@@ -37,17 +37,22 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 
 ###Running Sneer
 
-* Clone the [Sneer repository](https://github.com/sneerteam/sneer).
-* Sneer is a Gradle project. Import it in Android Studio
+* **Clone the [Sneer repository](https://github.com/sneerteam/sneer).**
+* **Sneer is a Gradle project. Import it in Android Studio.**
  * use the Quick Start dialog, or select File > Import Project...
  * select the sneer project root folder (where build.gradle and gradle.properties are)
-* Start an Emulator with an Android API 16 to 19.
+* **Start an Emulator with an Android API 16 to 19.**
  * [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
-* Edit run configurations set with module "android-main".
+* **Edit run configurations set with module "android-main".**
  * Select the button "Run/Debug Configuration" then select the "android.main" option.
  * ![](http://i.imgur.com/RacOFHi.png)
-* Run Sneer in the Emulator.
-(How?)
+* **Run Sneer in the Emulator.**
+ * click on "run" or press Shift+F10.
+ * ![](http://i.imgur.com/q9UtHuZ.png)
+ * select an active emulator or launch one.
+ * ![](http://i.imgur.com/xMlKWSQ.png)
+ * fill in your Sneer details then click "back"
+ * ![](http://i.imgur.com/21noQEs.png)
 
 ###Optional: Adding Google Play Services such as Maps
 Sneer runs without Google Play Services but a few features like using google maps will not be available. If you really, really want them, follow [[these instructions|Using Google Play Services such as Maps]].
