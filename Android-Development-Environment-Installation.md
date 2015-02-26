@@ -51,8 +51,9 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
  * ![](http://i.imgur.com/q9UtHuZ.png)
  * select an active emulator or launch one.
  * ![](http://i.imgur.com/xMlKWSQ.png)
- * fill in your Sneer details then click "back"
- * ![](http://i.imgur.com/21noQEs.png)
+
+There you go:
+![](http://i.imgur.com/21noQEs.png)
 
 ###Optional: Adding Google Play Services such as Maps
 Sneer runs without Google Play Services but a few features like using google maps will not be available. If you really, really want them, follow [[these instructions|Using Google Play Services such as Maps]].
