@@ -52,7 +52,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
  * select an active emulator or launch one.
  * ![](http://i.imgur.com/xMlKWSQ.png)
 
-There you go:
+There you go:    
 ![](http://i.imgur.com/21noQEs.png)
 
 ###Optional: Adding Google Play Services such as Maps
