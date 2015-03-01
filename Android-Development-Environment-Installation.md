@@ -30,10 +30,6 @@
 
 Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) work too.
 
-
-(Do I need to download stuff using the SDK Manager?)
-
-
 ###Running Sneer
 
 * **Clone the [Sneer repository](https://github.com/sneerteam/sneer).**
@@ -44,12 +40,12 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
  * [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
 * **Edit run configurations set with module "android-main".**
  * Select the button "Run/Debug Configuration" then select the "android.main" option.
- * ![](http://i.imgur.com/RacOFHi.png)
+![](http://i.imgur.com/RacOFHi.png)
 * **Run Sneer in the Emulator.**
  * click on "run" or press Shift+F10.
- * ![](http://i.imgur.com/q9UtHuZ.png)
+![](http://i.imgur.com/q9UtHuZ.png)
  * select an active emulator or launch one.
- * ![](http://i.imgur.com/xMlKWSQ.png)
+![](http://i.imgur.com/xMlKWSQ.png)
 
 There you go:    
 ![](http://i.imgur.com/21noQEs.png)
