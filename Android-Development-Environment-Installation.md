@@ -39,7 +39,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 * **Start an Emulator with an Android API 16 to 19.**
  * [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
 * **Choose the "android-main" Run Configuration.**
-![](http://i.imgur.com/eBmWESf.png)
+ ![](http://i.imgur.com/eBmWESf.png)
 * **Run Sneer in the Emulator.**
  * click on "run" or press Shift+F10.
 ![](http://i.imgur.com/q9UtHuZ.png)
