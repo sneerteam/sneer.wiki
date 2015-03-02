@@ -38,8 +38,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
  * select the sneer project root folder (where build.gradle and gradle.properties are)
 * **Start an Emulator with an Android API 16 to 19.**
  * [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
-* **Edit run configurations set with module "android-main".**
- * Select the button "Run/Debug Configuration" then select the "android.main" option.    
+* **Choose the "android-main" Run Configuration.**
 ![](http://i.imgur.com/RacOFHi.png)
 * **Run Sneer in the Emulator.**
  * click on "run" or press Shift+F10.
