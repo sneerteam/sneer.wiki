@@ -13,7 +13,7 @@ Bamboo (Mac II): http://sneer.me/public-key?42182FA20803981ADD672161387AA040B52C
 Tomás Müller Emulador: 
 
 
-Carlos emulador:
+Carlos emulador: http://sneer.me/public-key?FC81A607A481100D16B657CDB9A6767E1B06E9E41F95C7589B3954FBB9C32B1E
 
 
 Melqui Eugenio emulador: 
