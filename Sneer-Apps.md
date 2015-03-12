@@ -1,4 +1,4 @@
-Sneer Apps are applications that run on Sneer and can do [many things](Sneer API).
+Sneer Apps are applications that use the [[Sneer API]] to run on Sneer.
 
 You can find them on the Play store: <https://play.google.com/store/search?q=SneerApp>.
 
