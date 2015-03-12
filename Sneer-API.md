@@ -1,4 +1,4 @@
-Things SneerApps can do:
+Things [[Sneer Apps]] can do:
   - Send [[Text Messages]]
   - Send [[Fancy Messages]]
   - Host [[Partner Sessions]]
