@@ -1,6 +1,6 @@
-Start easy and work your way up:
-  - [[Sending Text Messages]]
-  - [[Sending Fancy Messages]]
-  - [[Partner Sessions]]
-  - [[Group Sessions]]
-  - [[Tuplespace]]
+Things SneerApps can do:
+  - Send [[Text Messages]]
+  - Send [[Fancy Messages]]
+  - Host [[Partner Sessions]]
+  - Host [[Group Sessions]]
+  - Rock the [[Tuplespace]]
