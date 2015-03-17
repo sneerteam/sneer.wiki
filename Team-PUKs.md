@@ -23,7 +23,6 @@ Melqui Eugenio emulador:
 
 Felipe Emulador: http://sneer.me/public-key?8A5992B9EF5BAE4A94005B09BEF2CC51BFD9BF309C0086BD9CEA810441C53153
 
-Felipe Device: http://sneer.me/public-key?3062EB5ABCCACF957BF8BBEBDA3E81B604550CF268FB89E98517AAD1489EE91E
-
+Felipe Device: 
 
 Peccin Emulador: 
