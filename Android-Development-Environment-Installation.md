@@ -30,12 +30,17 @@
 
 Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) work too.
 
-###Running Sneer
+###Building and Running Sneer
 
 * **Clone the [Sneer repository](https://github.com/sneerteam/sneer).**
-* **Sneer is a Gradle project. Import it in Android Studio.**
- * use the Quick Start dialog, or select File > Import Project...
- * select the sneer project root folder (where build.gradle and gradle.properties are)
+* **Before importing it in Android Studio, run the following command from the command line:**
+   * ```./reset-environment.sh``` _(if you are on Windows, use the Git Shell that ships with Github for Windows)_
+*  **Importing the projects in Android Studio**
+  *  use the Quick Start dialog, or select File > Import Project...
+  *  first select the build.gradle on the sneer root folder
+  *  wait until the project is ready
+  *  now open the Import Project dialog again and point it to the build.gradle on the android/ folder and import it
+* **At this point you should have both Sneer projects (core & android) open in separate Android Studio windows. If so, it's time to run the android project.**
 * **Start an Emulator with an Android API 16 to 19.**
  * [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
 * **Choose the "android-main" Run Configuration.**
