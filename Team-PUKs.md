@@ -32,7 +32,7 @@ Melqui Eugenio emulador:
 
 Felipe Emulador: http://sneer.me/public-key?8A5992B9EF5BAE4A94005B09BEF2CC51BFD9BF309C0086BD9CEA810441C53153
 
-Felipe Device: 
+Felipe Device: http://sneer.me/public-key?8A5992B9EF5BAE4A94005B09BEF2CC51BFD9BF309C0086BD9CEA810441C53153
 
 
 
