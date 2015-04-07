@@ -19,11 +19,6 @@
 * Open the SDK Manager in the Android SDK installation folder
 * Select and install "Android SDK Build-tools" revision 19.1
 
-###Leiningen
-
-* Install it: http://leiningen.org/#install
-* Run: ```lein downgrade 2.4.3```
-
 ###Android Emulator
 
 **Android Virtual Devices (AVDs) Included in Android Studio**
@@ -35,7 +30,10 @@
 
 Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) work too.
 
-http://leiningen.org/
+###Leiningen
+
+* Install it: http://leiningen.org/#install
+* Run: ```lein downgrade 2.4.3```
 
 ###Sneer
 
