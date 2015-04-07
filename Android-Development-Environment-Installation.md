@@ -1,4 +1,4 @@
-###Installing Android Studio
+###Android Studio
 * Download and install [Oracle JDK 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (if you use OpenJDK, Android Studio will be very slow).
 * [Set the JAVA_HOME environment variable](https://www.google.com.br/search?q=java_home+setting).
  * Important for Linux users: When setting environment variables, use [system-wide environment variables](https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables).
@@ -15,11 +15,15 @@
            ANDROID_HOME=<Android SDK install path>
            PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
-###Installing additional packages in the Android SDK
+###Android SDK Build Tools
 * Open the SDK Manager in the Android SDK installation folder
 * Select and install "Android SDK Build-tools" revision 19.1
 
-###Setting Up the Android Emulator
+###Leiningen
+
+* Install it: http://leiningen.org/#install
+
+###Android Emulator
 
 **Android Virtual Devices (AVDs) Included in Android Studio**
 
@@ -30,7 +34,9 @@
 
 Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) work too.
 
-###Building and Running Sneer
+http://leiningen.org/
+
+###Sneer
 
 * **Clone the [Sneer repository](https://github.com/sneerteam/sneer).**
 * **Before importing it in Android Studio, run the following command from the command line:**
@@ -54,7 +60,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 There you go:    
 ![](http://i.imgur.com/21noQEs.png)
 
-###Optional: Adding Google Play Services such as Maps
+###Optional: Google Play Services such as Maps
 Sneer runs without Google Play Services but a few features like using google maps will not be available. If you really, really want them, follow [[these instructions|Using Google Play Services such as Maps]].
 
 
