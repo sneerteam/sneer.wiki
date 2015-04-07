@@ -26,7 +26,7 @@
 ![](http://i.imgur.com/7WmcaJK.png)
 
 > **Accelerating your AVD Emulator**
-* It will be VERY, VERY slow by default. To accelerate it significantly, follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
+* It might be slow by default. To accelerate it, follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
 
 Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) work too.
 
