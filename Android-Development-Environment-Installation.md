@@ -38,7 +38,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 ###Sneer
 
 * **Clone the [Sneer repository](https://github.com/sneerteam/sneer).**
-* **Before importing it in Android Studio, run the following command from the command line:**
+* **In the sneer directory run:**
    * ```./reset-environment.sh``` _(if you are on Windows, use the Git Shell that ships with Github for Windows)_
 *  **Importing the projects in Android Studio**
   *  use the Quick Start dialog, or select File > Import Project...
