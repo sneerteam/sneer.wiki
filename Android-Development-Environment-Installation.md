@@ -22,7 +22,7 @@
 ###Leiningen
 
 * Install it: http://leiningen.org/#install
-* Run: ```lein downgrade 2.3.4```
+* Run: ```lein downgrade 2.4.0```
 
 ###Android Emulator
 
