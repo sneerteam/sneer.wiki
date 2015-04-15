@@ -17,7 +17,7 @@
 
 ###Android SDK Build Tools
 * Open the SDK Manager in the Android SDK installation folder
-* Select and install "Android SDK Build-tools" revision 19.1
+* Select and install "Android SDK Build-tools" revision 22.0.1
 
 ###Android Emulator
 
@@ -46,7 +46,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
   *  wait until the project is ready
   *  now open the Import Project dialog again and point it to the build.gradle on the android/ folder and import it
 * **At this point you should have both Sneer projects (core & android) open in separate Android Studio windows. If so, it's time to run the android project.**
-* **Start an Emulator with an Android API 16 to 19.**
+* **Start an Emulator (Android API min => 16)**
  * [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
 * **Choose the "android-main" Run Configuration.**
  ![](http://i.imgur.com/eBmWESf.png)
