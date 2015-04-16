@@ -49,7 +49,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 * **Start an Emulator (minimum Android API => 16)**
  * [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
 * **Choose the "android-main" Run Configuration.**
- ![](http://i.imgur.com/eBmWESf.png)
+![](http://i.imgur.com/eBmWESf.png)
 * **Run Sneer in the Emulator.**
  * click on "run" or press Shift+F10.
 ![](http://i.imgur.com/q9UtHuZ.png)
@@ -60,7 +60,7 @@ There you go:
 ![](http://i.imgur.com/21noQEs.png)
 
 ###Optional: Google Play Services such as Maps
-Sneer runs without Google Play Services but a few features like using google maps will not be available. If you really, really want them, follow [[these instructions|Using Google Play Services such as Maps]].
+Sneer runs without Google Play Services. If you want to write an app using them, follow [[these instructions|Using Google Play Services such as Maps]].
 
 
 #Enjoy!
