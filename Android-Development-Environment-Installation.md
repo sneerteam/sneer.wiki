@@ -47,6 +47,7 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
   *  Do the same to import build.gradle in the android/ folder.
 * At this point you should have both Sneer projects (core & android) open in separate Android Studio windows. If so, it's time to run the android project.**
 * **Choose the "android-main" Run Configuration.**
+
 ![](http://i.imgur.com/eBmWESf.png)
 * **Run Sneer in the Emulator.**
  * click on "run" or press Shift+F10.
