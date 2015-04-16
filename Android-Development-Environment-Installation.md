@@ -21,12 +21,12 @@
 
 ###Android Emulator
 
-**Android Virtual Devices (AVDs) Included in Android Studio**
+**Accelerating your AVD Emulator**
+* It might be slow by default. To accelerate it, follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
 
 ![](http://i.imgur.com/7WmcaJK.png)
-
-> **Accelerating your AVD Emulator**
-* It might be slow by default. To accelerate it, follow [this tutorial](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager)
+* Create one or more Android Virtual Devices (AVDs) using Android Studio
+* Set the Android API to level 16 or greater [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
 
 Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) work too.
 
@@ -37,17 +37,15 @@ Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) wor
 
 ###Sneer
 
-* **Clone the [Sneer repository](https://github.com/sneerteam/sneer).**
-* **In the sneer directory run:**
-   * ```./reset-environment.sh``` _(if you are on Windows, use the Git Shell that ships with Github for Windows)_
-*  **Importing the projects in Android Studio**
-  *  use the Quick Start dialog, or select File > Import Project...
-  *  first select the build.gradle on the sneer root folder
-  *  wait until the project is ready
-  *  now open the Import Project dialog again and point it to the build.gradle on the android/ folder and import it
-* **At this point you should have both Sneer projects (core & android) open in separate Android Studio windows. If so, it's time to run the android project.**
-* **Start an Emulator (minimum Android API => 16)**
- * [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
+* Clone the [Sneer repository](https://github.com/sneerteam/sneer).
+* In the sneer directory run:
+   * ```./reset-environment.sh``` (On Windows, use the Git Shell that ships with Github for Windows)
+*  *Import the projects in Android Studio*
+  *  Use the Quick Start "Open Non-Android Studio Project" option or select File > Import Project...
+  *  Select build.gradle on the sneer root folder.
+  *  Wait until the project is ready.
+  *  Do the same to import build.gradle in the android/ folder.
+* At this point you should have both Sneer projects (core & android) open in separate Android Studio windows. If so, it's time to run the android project.**
 * **Choose the "android-main" Run Configuration.**
 ![](http://i.imgur.com/eBmWESf.png)
 * **Run Sneer in the Emulator.**
