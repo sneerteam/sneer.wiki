@@ -2,11 +2,11 @@
 
 * Create your new Android app project.
 
-* Remove this line from the main activity of you app
+* On your AndroidManifest.xml file remove this line from the main activity of your app
 ```
     <category android:name="android.intent.category.LAUNCHER" />
 ```
-* And add this one to your AndroidManifest.xml file inside the "application" section:
+* And add this one inside the "application" section:
 ```
     <meta-data android:name="SneerApp" android:value=""/>
 ```
