@@ -2,11 +2,14 @@
 
 * Create your new Android app project.
 
-* Add one line to your AndroidManifest.xml file inside the "application" section:
+* Remove this line from the main activity of you app
+```
+    <category android:name="android.intent.category.LAUNCHER" />
+```
+* And add this one to your AndroidManifest.xml file inside the "application" section:
 ```
     <meta-data android:name="SneerApp" android:value=""/>
 ```
-
 * Your app can only have one activity, for now.
 
 * Run your app on a device with Sneer installed. Sneer will detect it automatically and add its activity to the conversation app list. Your activity will be started when the user clicks on the list.
