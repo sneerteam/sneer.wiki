@@ -1,11 +1,11 @@
 ###Android Studio
 
-* Follow the [[Android Development Environment Installation]] tutorial.
+* Please be sure to follow [[these steps]].
 
 ###Leiningen
 
 * Install it: http://leiningen.org/#install
-* Run: ```lein downgrade 2.4.3```
+* Run: ```lein downgrade 2.4.3``` (this will not work if you install lein using a package manager like apt-get)
 
 ###Sneer
 
