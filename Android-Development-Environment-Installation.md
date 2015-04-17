@@ -30,36 +30,5 @@
 
 Other emulators such as [Genymotion](https://www.genymotion.com/#!/download) work too.
 
-###Leiningen
-
-* Install it: http://leiningen.org/#install
-* Run: ```lein downgrade 2.4.3```
-
-###Sneer
-
-* Clone the [Sneer repository](https://github.com/sneerteam/sneer).
-* In the sneer directory run:
-   * ```./reset-environment.sh``` (On Windows, use the Git Shell that ships with Github for Windows)
-*  Import the projects in Android Studio
-  *  Use the Quick Start "Open Non-Android Studio Project" option or select File > Import Project...
-  *  Select build.gradle on the sneer/ root folder.
-  *  Wait until the project is ready.
-  *  Do the same to import build.gradle in the sneer/android folder.
-* At this point you should have both Sneer projects (core & android) open in separate Android Studio windows. If so, it's time to run the android project.**
-* **Choose the "android-main" Run Configuration.**
-
-![](http://i.imgur.com/eBmWESf.png)
-* **Run Sneer in the Emulator.**
- * click on "run" or press Shift+F10.
-![](http://i.imgur.com/q9UtHuZ.png)
- * select an active emulator or launch one.
-![](http://i.imgur.com/xMlKWSQ.png)
-
-There you go:    
-![](http://i.imgur.com/21noQEs.png)
-
 ###Optional: Google Play Services such as Maps
 Sneer runs without Google Play Services. If you want to write an app using them, follow [[these instructions|Using Google Play Services such as Maps]].
-
-
-#Enjoy!
