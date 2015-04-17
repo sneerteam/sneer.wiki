@@ -1,4 +1,4 @@
-(A one-line API)
+(A dependency-free, one-line API)
 
 * Follow our [[Android Development Environment Installation]] steps.
 
