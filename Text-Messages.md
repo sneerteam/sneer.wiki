@@ -13,7 +13,8 @@
 
 * To send a text message in the Sneer conversation, your activity calls one line:
 ```
-    getIntent().<Intent>getParcelableExtra("SEND_MESSAGE").setAction("Your message!")
+    startService(getIntent().<Intent>getParcelableExtra("SEND_MESSAGE").setAction("Your message!"))
+    
 ```
 
 * Build awesome apps. :)
