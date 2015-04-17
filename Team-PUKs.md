@@ -36,4 +36,4 @@ Felipe Device: http://sneer.me/public-key?8A5992B9EF5BAE4A94005B09BEF2CC51BFD9BF
 
 
 
-Peccin Emulador: 
+Peccin Emulador: http://sneer.me/public-key?07E1846FB77A70CBA7BC5C2965D053A417428078A32B7F3157D86F72028D5BA9&invite=36723ffc2c544c948e58bc9844f473d6
