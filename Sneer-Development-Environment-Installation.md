@@ -1,6 +1,6 @@
 ###Android Studio
 
-* Please be sure to follow [[these steps]].
+* Please be sure to follow our [[Android Development Environment Installation]] tutorial.
 
 ###Leiningen
 
