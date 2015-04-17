@@ -8,7 +8,7 @@
 ```
     <category android:name="android.intent.category.LAUNCHER" />
 ```
-* And add this line to the "application" section:
+* Add this line to the "application" section:
 ```
     <meta-data android:name="SneerApp" android:value=""/>
 ```
