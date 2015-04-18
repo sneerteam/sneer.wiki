@@ -4,7 +4,7 @@
 
 * Create your new Android app project.
 
-* Remove the following line from your AndroidManifest.xml file because your app will be launched by Sneer:
+* Remove the following line from your AndroidManifest.xml file because your app will be launched by Sneer, not by the Android launcher:
 ```
     <category android:name="android.intent.category.LAUNCHER" />
 ```
