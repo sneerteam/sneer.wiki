@@ -8,9 +8,14 @@
 ```
     <category android:name="android.intent.category.LAUNCHER" />
 ```
-* Add this line to the "application" section:
+* Make sure your activity looks like this:
 ```
-    <meta-data android:name="SneerApp" android:value=""/>
+    <activity
+        android:name=".MyActivity"
+        android:excludeFromRecents="true"
+        android:exported="true">
+        <meta-data android:name="sneer:session-type" android:value="lizard-spock" />
+    </activity>
 ```
 * Make sure your app has only one activity, for now.
 
