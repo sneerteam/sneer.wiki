@@ -14,7 +14,7 @@
         android:name=".MyActivity"
         android:excludeFromRecents="true"
         android:exported="true">
-        <meta-data android:name="sneer:session-type" android:value="lizard-spock" />
+        ...
     </activity>
 ```
 * Make sure your app has only one activity, for now.
