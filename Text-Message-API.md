@@ -1,6 +1,6 @@
 A dependency-free, one-line API.
 
-* Follow our [[Android Development Environment Installation]] steps.
+* If you are new to Android, you can follow our [[Android Development Environment Installation]] steps.
 
 * Create your new Android app project.
 
