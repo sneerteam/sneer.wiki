@@ -36,4 +36,4 @@ A dependency-free, one-line API.
 ###Important
 * Publish your app on the play store with "SneerApp" in the description. It will be shown in [this list](https://play.google.com/store/search?q=SneerApp) when users click the "Find Apps" button in Sneer.
 
-* Build awesome apps. :)
+* Aim for simple, awesome apps.
