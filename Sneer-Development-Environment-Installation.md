@@ -12,7 +12,7 @@
 ###Sneer
 * Clone the [Sneer repository](https://github.com/sneerteam/sneer).
 * In the sneer directory run:
-   * ```./reset-environment-skummet.sh``` (On Windows, use the Git Shell that ships with Github for Windows)
+   * ```./reset-environment-skummet.sh``` (To run it on Windows, use the Git Shell that ships with Github for Windows)
 *  Import the projects in Android Studio
   *  Use the Quick Start "Open Non-Android Studio Project" option or select File > Import Project...
   *  Import build.gradle in the sneer/android folder.
