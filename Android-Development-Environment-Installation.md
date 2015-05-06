@@ -15,10 +15,6 @@
            ANDROID_HOME=<Android SDK install path>
            PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
-###Android SDK Build Tools
-* Open the SDK Manager using the menu button in Android Studio
-* Select and install "Android SDK Build-tools" revision 22.0.1
-
 ###Android Emulator
 
 (The [Genymotion](https://www.genymotion.com/#!/download) emulator is easier to use and works better that the official AVDs below.)
