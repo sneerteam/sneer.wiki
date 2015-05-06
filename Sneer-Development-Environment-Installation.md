@@ -15,14 +15,11 @@
    * ```./reset-environment-skummet.sh``` (On Windows, use the Git Shell that ships with Github for Windows)
 *  Import the projects in Android Studio
   *  Use the Quick Start "Open Non-Android Studio Project" option or select File > Import Project...
-  *  Select build.gradle on the sneer/ root folder.
-  *  Wait until the project is ready.
-  *  Do the same to import build.gradle in the sneer/android folder.
-* At this point you should have both Sneer projects (core & android) open in separate Android Studio windows. If so, it's time to run the android project.**
+  *  Import build.gradle in the sneer/android folder.
 * **Choose the "android-main" Run Configuration.**
 
 ![](http://i.imgur.com/eBmWESf.png)
-* **Run Sneer in an Emulator, such as [Genymotion](https://www.genymotion.com).**
+* **Run Sneer in an Emulator, such as [Genymotion](https://www.genymotion.com) using Android API 16 or higher.**
  * click on "run" or press Shift+F10.
 ![](http://i.imgur.com/q9UtHuZ.png)
  * select an active emulator or launch one.
