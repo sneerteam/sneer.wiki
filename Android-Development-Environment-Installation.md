@@ -17,13 +17,9 @@
 
 ###Android Emulator
 
-(The [Genymotion](https://www.genymotion.com/#!/download) emulator is easier to use and works better that the official AVDs below.)
+* Install the [Genymotion](https://www.genymotion.com/#!/download) emulator. It is easier to use and works better that the Android Virtual Devices (AVDs) included in Android Studio.
 
-![](http://i.imgur.com/7WmcaJK.png)
-* Create one or more Android Virtual Devices (AVDs) using Android Studio
-* Set the Android API to level 16 or greater [_Managing AVDs with AVD Manager_](https://developer.android.com/tools/devices/managing-avds.html)
-* **Make sure you choose a "x86" device image or it will be slow!**
-* On Windows, you can further accelerate your AVDs using [Intel HAXM](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager).
+* Create some Genymotion devices setting the Android API to level 16 or greater
 
 ###Optional: Google Play Services such as Maps
 Sneer runs without Google Play Services. If you want to write an app using them, follow [[these instructions|Using Google Play Services such as Maps]].
