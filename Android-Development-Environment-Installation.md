@@ -19,7 +19,9 @@
 
 * Install the [Genymotion](https://www.genymotion.com/#!/download) emulator. It is easier to use and works better that the Android Virtual Devices (AVDs) included in Android Studio.
 
-* Create some Genymotion devices setting the Android API to level 16 or greater
+* Create one or more Genymotion devices setting the Android API to level 16 or greater.
+
+* Run the Genymotion device(s) you created. These devices will be automatically available in Android Studio when launching Android apps.
 
 ###Optional: Google Play Services such as Maps
 Sneer runs without Google Play Services. If you want to write an app using them, follow [[these instructions|Using Google Play Services such as Maps]].
