@@ -23,7 +23,7 @@
 
 * Start the Genymotion device(s) you created. These devices will be automatically available in Android Studio when launching Android apps.
 
-* Create a new Android Studio app project from the available templates and run it to make sure everything works.
+* Create a new, empty Android Studio app project from the available templates and run it just to make sure everything works.
 
 ###Optional: Google Play Services such as Maps
 Sneer runs without Google Play Services. If you want to write an app using them, follow [[these instructions|Using Google Play Services such as Maps]].
