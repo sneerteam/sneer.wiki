@@ -1,8 +1,10 @@
 Set up your [[Android Development Environment]]
 
-Make sure you are using the latest Sneer release from the play store or get the [latest APK](https://github.com/sneerteam/sneer/releases/latest) for your emulator.
+Make sure you are using the latest Sneer release:
+- [Play store release](https://play.google.com/store/apps/details?id=sneer.main) for your device.
+- [Latest APK](https://github.com/sneerteam/sneer/releases/latest) for your emulator.
 
-Create or import the Android app you wish to enhance with sovereign features.
+Create or open the Android app you wish to enhance with sovereign features.
 
 ###AndroidManifest.xml File
 Add this line to the application section:
