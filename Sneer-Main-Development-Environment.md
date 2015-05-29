@@ -1,5 +1,5 @@
 ###Android Studio
-* Please be sure to follow our [[Android Development Environment Installation]] tutorial.
+* Please be sure to follow our [[Android Development Environment]] installation tutorial.
 
 ###Android SDK Build Tools
 * Open the SDK Manager using the menu button in Android Studio
