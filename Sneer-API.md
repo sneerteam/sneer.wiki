@@ -18,7 +18,4 @@
 ```
 Choose what you want your app to do:
   - Send [Text Messages](Text Message API)
-  - Send [[Fancy Messages]]
   - Host [[Partner Sessions]]
-  - Host [[Group Sessions]]
-  - Rock the [[Tuplespace]]
