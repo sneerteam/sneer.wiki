@@ -1,6 +1,6 @@
 Set up your [[Android Development Environment]]
 
-Download the [latest Sneer APK](https://github.com/sneerteam/sneer/releases/latest) and install it on to your emulator (for Genymotion, just drag it onto the emulator window).
+Make sure you are using the latest Sneer release from the play store or get the [latest APK](https://github.com/sneerteam/sneer/releases/latest) for your emulator.
 
 Create or import the Android app you wish to enhance with sovereign features.
 
