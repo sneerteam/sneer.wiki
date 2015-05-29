@@ -1,4 +1,4 @@
-Set up your [[Android Development Environment]]
+Set up your [[Android Development Environment]].
 
 Make sure you are using the latest Sneer release:
 - [Play store release](https://play.google.com/store/apps/details?id=sneer.main) for your device.
