@@ -33,4 +33,4 @@ This page shows you how to develop and make changes to the Sneer's main UI.
 ![](http://i.imgur.com/xMlKWSQ.png)
 
 There you go:    
-![](http://i.imgur.com/21noQEs.png)
+![](http://i.imgur.com/o05xwI4.png)
