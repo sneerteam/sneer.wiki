@@ -17,6 +17,10 @@ This page shows you how to develop and make changes to the Sneer's main UI.
 * **Choose the "android-main" Run Configuration.**
 
 ![](http://i.imgur.com/eBmWESf.png)
+* **Open the "Edit Configurarions..." for "android-main".**
+![](http://i.imgur.com/zyAee4U.png)
+* **Change it to launch the "ConversationListActivity" and click OK.**
+![](http://i.imgur.com/an96SCs.png)
 * **Run Sneer in an Emulator, such as [Genymotion](https://www.genymotion.com) using Android API 16 or higher.**
  * click on "run" or press Shift+F10.
 ![](http://i.imgur.com/q9UtHuZ.png)
