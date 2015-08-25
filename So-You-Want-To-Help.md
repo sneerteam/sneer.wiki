@@ -18,7 +18,7 @@ If you haven't, go and come back after you have.
 
 #### Step 3
 
-Adapt an existing Sneer app to play with the https://github.com/sneerteam/sneer/wiki/Sneer-API
+Adapt an existing Sneer app to play with the [[Sneer API]]
 
 #### Step 4
 
