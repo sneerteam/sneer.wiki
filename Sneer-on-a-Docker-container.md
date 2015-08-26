@@ -2,7 +2,7 @@
 
 2. [Install Docker](http://docs.docker.com/linux/step_one/)
 
-3 If you want to run docker without ```sudo``` make sure to create the docker group and add your user: ```sudo usermod -aG docker $USER```. Log out and log back in. This ensures your user is running with the correct permissions.
+3. If you want to run docker without ```sudo``` make sure to create the docker group and add your user: ```sudo usermod -aG docker $USER```. Log out and log back in. This ensures your user is running with the correct permissions.
 
 4. ```git clone https://github.com/sneerteam/sneer.git```
 
