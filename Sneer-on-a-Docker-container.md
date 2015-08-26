@@ -6,14 +6,14 @@
 
 3 - ```cd sneer```
 
-4 - ```make build``` download all required tools
+4 - ```make build``` to download all required tools
 
-5 - ```make hack```  starts Android Studio
+5 - ```make hack```  to start Android Studio
 
-6 - Import /workspace/build.gradle
+6 - Import /sneer/build.gradle
 
 7 - Open the terminal inside Android Studio and run ```./reset-environment-skummet.sh```
 
-8 - Import /workspace/android/build.gradle
+8 - Import /sneer/android/build.gradle
 
 9 - Run it on your device or on Genymotion 
