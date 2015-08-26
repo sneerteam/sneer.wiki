@@ -1,3 +1,5 @@
+0 - [Install Genymotion](https://www.genymotion.com/)
+
 1 - [Install Docker](http://docs.docker.com/linux/step_one/)
 
 2 - ```git clone https://github.com/sneerteam/sneer.git```
