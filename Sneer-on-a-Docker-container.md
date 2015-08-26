@@ -1,4 +1,4 @@
-0 - [Install Genymotion](https://www.genymotion.com/)
+0 - [Install Genymotion](https://www.genymotion.com/) and create a virtual device (api 16+)
 
 1 - [Install Docker](http://docs.docker.com/linux/step_one/)
 
