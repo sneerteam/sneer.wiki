@@ -12,10 +12,10 @@
 
 7. ```make hack```  to start Android Studio
 
-8. Import /sneer/build.gradle
+8. Import /home/developer/sneer/build.gradle
 
 9. Open the terminal inside Android Studio and run ```./reset-environment-skummet.sh```
 
-10. Import /sneer/android/build.gradle
+10. Import /home/developer/sneer/android/build.gradle
 
 11. Run it on your device or on Genymotion
