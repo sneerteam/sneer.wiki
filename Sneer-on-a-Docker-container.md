@@ -4,6 +4,19 @@
 
 3. If you want to run docker without ```sudo```, make sure to create the docker group and add your user to it: ```sudo usermod -aG docker $USER```. Log out and log back in. This ensures your user is running with the correct permissions.
 
-...
+4. ```docker pull felipebueno/android-studio```
 
-11. Run it on your device or on Genymotion
+5. Then run the following command (you can copy and paste it):
+```bash
+xhost + \
+set -x \
+docker run -ti \
+           --net=host \
+           --name sneer-studio \
+           --privileged \
+           -e DISPLAY \
+           -v /tmp/.X11-unix:/tmp/.X11-unix \
+           felipebueno/android-studio \
+           /bin/studio \
+set +x \
+xhost -
