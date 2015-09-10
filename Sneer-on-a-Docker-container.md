@@ -1,4 +1,4 @@
-1. [Install Genymotion](https://www.genymotion.com/) and create a virtual device (api 16+)
+1. [Install Genymotion](https://www.genymotion.com/) and create a virtual device with API 16+. Genymotion for Linux requires [VirtualBox](https://www.virtualbox.org/wiki/Linux_Downloads).
 
 2. [Install Docker](http://docs.docker.com/linux/step_one/)
 
