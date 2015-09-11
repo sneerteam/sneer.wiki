@@ -8,8 +8,8 @@
 
 5. Then run the following command (you can copy and paste it):
 ```bash
-xhost + \
-set -x \
+xhost +
+set -x
 docker run -ti \
            --net=host \
            --name sneer-studio \
@@ -17,6 +17,6 @@ docker run -ti \
            -e DISPLAY \
            -v /tmp/.X11-unix:/tmp/.X11-unix \
            felipebueno/android-studio \
-           /bin/studio \
-set +x \
+           /bin/studio
+set +x
 xhost -
