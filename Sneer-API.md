@@ -11,7 +11,7 @@ Add this line to the application section:
 ```
 <meta-data android:name="SneerApp" android:value=""/>
 ```
-Make sure the activities to be launched within Sneer conversations look like this:
+Make sure all activities to be launched within Sneer conversations look like this:
 ```
     <activity
         android:name=".MyActivity"
@@ -20,7 +20,7 @@ Make sure the activities to be launched within Sneer conversations look like thi
         ...
     </activity>
 ```
-Choose what you want your app to do:
+Choose what you want each Activity to do:
 - Send [Text Messages](Text Message API)
 - Host interactive [[Partner Sessions]]
 
