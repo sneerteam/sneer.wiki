@@ -1,4 +1,14 @@
-The PartnerSession API lets you create interactive apps in the context of a Sneer conversation.
+The PartnerSession API lets you create interactive apps such as games and other shared experiences.
+
+Suppose you want to implement a game of chess. Each game will be a "session" within a Sneer conversation. A session is a sequence of app-specific messages exchanged between you and a partner. In the chess app, for example, each message will be a chess move.
+
+###Session Type
+Add the following to your Chess activity:
+```
+<meta-data
+	android:name="sneer:session-type"
+	android:value="chess"/>
+```
 
 ###Joining the Session
 ```
