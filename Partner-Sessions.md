@@ -1,6 +1,8 @@
 The PartnerSession API lets you create interactive apps such as games and other shared experiences.
 
-Suppose you want to implement a game of chess. Each game will be a "session" within a Sneer conversation. A session is a sequence of app-specific messages exchanged between you and a partner. In the chess app, for example, each message will be a chess move.
+A session is a sequence of app-specific messages exchanged between you and a partner.
+
+Suppose you want to implement a game of chess. Each game you play will be a session and each chess move will be a message within that session.
 
 ###Session Type
 Add the following to your Chess activity:
@@ -24,7 +26,7 @@ session = PartnerSession.join(this, new PartnerSession.Listener() {
 	}
 });
 ```
-PartnerSession.join returns a PartnerSession. In the example above, we kept it in a session field.
+PartnerSession.join returns a PartnerSession. In the example above, it is kept in a field.
 
 ###Sending Messages
 ```
