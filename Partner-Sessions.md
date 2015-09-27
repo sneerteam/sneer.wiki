@@ -42,5 +42,12 @@ message.wasSentByMe() // Returns true if you sent this message, false if your pa
 message.payload() // Returns the object that was sent.
 ```
 
+###Closing
+In the activity's onDestroy() method, it closes the session:
+```
+session.close();
+```
+The session can still be joined normally by future activities.
+
 ###Example
-The [Lizard Spock example app](https://github.com/felipebueno/lizardspock) is implemented in a single Activity class using the API above.
+The [Lizard Spock example app](https://github.com/felipebueno/lizardspock) is implemented in a single activity class using the API above.
