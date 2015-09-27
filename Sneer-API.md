@@ -20,10 +20,13 @@ Make sure all activities to be launched within Sneer conversations look like thi
         ...
     </activity>
 ```
+
+###APIs
 Choose what you want each Activity to do:
 - Send [Text Messages](Text Message API)
 - Host interactive [[Partner Sessions]]
 
+###Run
 Run your app on a device with Sneer installed. Sneer will detect it automatically and add its activity to the conversation app list. Your activity will be started when the user taps it.
 
 ###Be Seen
