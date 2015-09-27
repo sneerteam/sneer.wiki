@@ -5,14 +5,16 @@ A session is a sequence of app-specific messages exchanged between you and a par
 Suppose you want to implement a game of chess. Each game you play will be a session and each chess move will be a message within that session.
 
 ###Session Type
-Add the following to your Chess activity:
+Add this to an activity section in AndroidManifest.xml:
 ```
 <meta-data
 	android:name="sneer:session-type"
 	android:value="chess"/>
 ```
+That activity will be opened by Sneer when the user starts or opens a chess game session.
 
 ###Joining the Session
+In the activity's onCreate() method, it joins the session to receive the session's messages:
 ```
 session = PartnerSession.join(this, new PartnerSession.Listener() {
 	@Override
@@ -26,7 +28,7 @@ session = PartnerSession.join(this, new PartnerSession.Listener() {
 	}
 });
 ```
-PartnerSession.join returns a PartnerSession. In the example above, it is kept in a field.
+PartnerSession.join(...) returns a PartnerSession. In the example above, it is kept in a field.
 
 ###Sending Messages
 ```
