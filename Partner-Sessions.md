@@ -2,7 +2,7 @@ The PartnerSession API lets you create interactive apps such as games and other 
 
 A session is a sequence of app-specific messages exchanged between you and a partner.
 
-Suppose you want to implement a game of chess. Each game you play will be a session and each chess move will be a message within that session.
+In a Chess app, for example, each game of chess will be a session and each chess move will be a message within that session.
 
 ###Session Type
 Add this to an activity section in AndroidManifest.xml:
