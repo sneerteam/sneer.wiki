@@ -1,7 +1,5 @@
 The PartnerSession API lets you create interactive apps such as games and other shared experiences.
 
-A session is a sequence of app-specific messages exchanged between you and a partner.
-
 In a Chess app, for example, each game of chess will be a session and each chess move will be a message within that session.
 
 ###Session Type
