@@ -45,7 +45,7 @@ You can send Strings, Integers, Longs, arrays, Maps, and Lists.
 ###Handling Messages
 ```
 message.wasSentByMe() // Returns true if you sent this message, false if your partner sent it.
-message.payload() // Returns the object that was sent.
+message.payload() // Returns the value that was sent.
 ```
 
 ###Closing
