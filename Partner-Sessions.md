@@ -40,7 +40,7 @@ PartnerSession.join(...) returns a PartnerSession. In the example above, it is k
 ```
 session.send(object);
 ```
-You can send objects and collections such as Strings, Integers, arrays, Maps, Lists or combinations thereof.
+You can send Strings, Integers, Longs, arrays, Maps, and Lists.
 
 ###Handling Messages
 ```
