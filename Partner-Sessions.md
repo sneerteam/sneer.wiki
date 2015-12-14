@@ -11,6 +11,14 @@ Add this to an activity section in AndroidManifest.xml:
 ```
 That activity will be opened by Sneer when the user starts or opens a chess game session.
 
+###API Dependency
+Add this to the dependencies section of the build.gradle file in the app folder:
+```
+compile 'me.sneer:sneer-android-api:X.Y.Z'
+```
+X.Y.Z is the latest version found here: http://mvnrepository.com/artifact/me.sneer/sneer-android-api
+Make sure you are editing the build.gradle file in the app folder. There are others.
+
 ###Joining the Session
 In the activity's onCreate() method, it joins the session to receive the session's messages:
 ```
