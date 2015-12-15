@@ -16,7 +16,7 @@ Add this to the dependencies section of the build.gradle file in the app folder:
 ```
 compile 'me.sneer:sneer-android-api:X.Y.Z'
 ```
-X.Y.Z is the latest version found here: http://mvnrepository.com/artifact/me.sneer/sneer-android-api
+X.Y.Z is the latest version found [here](http://mvnrepository.com/artifact/me.sneer/sneer-android-api).
 Make sure you are editing the build.gradle file in the app folder. There are others.
 
 ###Joining the Session
