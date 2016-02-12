@@ -11,4 +11,4 @@ English
 - [[Using Google Play Services such as Maps]]
 
 Português (pt-BR)
-- [[Home.pt-BR]]
+- [[Início]]
