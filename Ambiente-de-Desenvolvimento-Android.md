@@ -21,9 +21,9 @@
 
 * Crie um ou mais dispositivos Genymotion definindo a API do Android para nível 16 ou superior.
 
-* Inicie o(s) dispositivo(s) Genymotion que você criou. Esses dispositivoes estarão disponíveis automáticaments no Android Studio quando lançar os Android apps.
+* Inicie o(s) dispositivo(s) Genymotion que você criou. Esses dispositivos estarão disponíveis automaticamente no Android Studio quando lançar os Android apps.
 
-* Crie um novo, vázio Android Studio app project from a partir dos templates disponíveis e execute-o apenas para se certificar de que está tudo funcionando.
+* Crie um novo, vazio Android Studio app project from a partir dos templates disponíveis e execute-o apenas para se certificar de que está tudo funcionando.
 
-###Opicionalo: Google Play Services como Maps
-O Sneer roda sem o Google Play Services. Se você quer utilizar um aplicativo utliziando-os, siga [[Siga estas instruções|Using Google Play Services such as Maps]].
+###Opicional: Google Play Services como Maps
+O Sneer roda sem o Google Play Services. Se você quer utilizar um aplicativo utilizando-os, siga [[Siga estas instruções|Using Google Play Services such as Maps]].
