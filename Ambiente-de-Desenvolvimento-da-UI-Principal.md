@@ -33,5 +33,6 @@ Se você quer desenvolver para o core do Sneer vá para o [[Ambiente de Desenvol
 ![](http://i.imgur.com/q9UtHuZ.png)
  * selecione um emulador ativo ou lance um.
 ![](http://i.imgur.com/xMlKWSQ.png)
+
 Pronto:    
 ![](http://i.imgur.com/o05xwI4.png)
