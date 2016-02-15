@@ -13,3 +13,5 @@ English
 Português (pt-BR)
 - [[Início]]
 - [[Ambiente de Desenvolvimento Android]]
+- [[Ambiente de Desenvolvimento do Núcleo]]
+- [[Ambiente de Desenvolvimento da UI Principal]]
