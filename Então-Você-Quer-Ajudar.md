@@ -1,6 +1,6 @@
 Ahoy, Marinheiro! Então você quer ajudar navegar o barco Sneer. Fair enough.
 
-Capitão Torvalds e sua tripulação tinham tudo no mole antigamente, antes da internet. Agora, vários perigos rondam a: Sereias como Netflix e Facebook seduzindo-nos para o mar.
+Capitão Torvalds e sua tripulação tinham tudo no mole antigamente, antes da internet. Agora, vários perigos rondam a: Sereias como Netflix e Facebook seduzindo-nos para as profundezas.
 
 ![Sereias](http://mysticinvestigations.com/paranormal/wp-content/uploads/2013/12/Mermaids-Sun-Bathing.jpg)
 
