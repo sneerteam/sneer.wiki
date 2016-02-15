@@ -23,7 +23,7 @@ Certifique-se que todas as atividades a serem lançadas dentro das conversas do 
 
 ###APIs
 Escolha o que você quer que cada Atividade faça:
-- envies [Mensagens de texto](Text Message API)
+- Envie [Mensagens de texto](Text Message API)
 - Hospede [[Partner Sessions]] interativas
 
 ###Execute
