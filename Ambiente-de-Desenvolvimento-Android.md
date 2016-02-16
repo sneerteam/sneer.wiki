@@ -5,7 +5,7 @@
 * Baixe e instale o [Android Studio](http://developer.android.com/sdk/index.html) incluindo o Android SDK.
 * Defina as variáveis de ambiente:
         
-          OS X:
+          Mac OS X:
            ANDROID_HOME=<Android SDK install path>
            PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
           Linux:
