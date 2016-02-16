@@ -21,7 +21,7 @@
 
 * Crie um ou mais dispositivos Genymotion definindo a API do Android para nível 16 ou superior.
 
-* Inicie o(s) dispositivo(s) Genymotion que você criou. Esses dispositivos estarão disponíveis automaticamente no Android Studio quando lançar os Android apps.
+* Inicie o(s) dispositivo(s) Genymotion que você criou. Esses dispositivos estarão disponíveis automaticamente no Android Studio quando executar apps.
 
 * Crie um projeto novo no Android Studio a partir dos modelos disponíveis e execute-o apenas para se certificar de que está tudo funcionando.
 
