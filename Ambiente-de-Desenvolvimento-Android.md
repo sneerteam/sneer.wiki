@@ -26,4 +26,4 @@
 * Crie um novo, vazio Android Studio app project a partir dos templates disponíveis e execute-o apenas para se certificar de que está tudo funcionando.
 
 ###Opcional: Google Play Services (para usar Google Maps, etc)
-O Sneer roda sem o Google Play Services. Se você quer utilizar um aplicativo utilizando-os, [[siga estas instruções|Usando Google Play Services como Maps]].
+O Sneer roda sem o Google Play Services. Se você quer utilizar um aplicativo utilizando-os, [[siga estas instruções|Usando Google Play Services (Google Maps, etc)]].
