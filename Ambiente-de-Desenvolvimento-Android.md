@@ -17,13 +17,13 @@
 
 ###Emulator de Android
 
-* Instale o emulador [Genymotion](https://www.genymotion.com/#!/download). É mais fácil de usar e trabalha melhor do que os Android Virtual Devices (AVDs) incluídos no Android Studio.
+* Instale o emulador [Genymotion](https://www.genymotion.com/#!/download). É fácil de usar e ainda tem performance melhor do que os Android Virtual Devices (AVDs) incluídos no Android Studio.
 
 * Crie um ou mais dispositivos Genymotion definindo a API do Android para nível 16 ou superior.
 
 * Inicie o(s) dispositivo(s) Genymotion que você criou. Esses dispositivos estarão disponíveis automaticamente no Android Studio quando lançar os Android apps.
 
-* Crie um novo, vazio Android Studio app project a partir dos templates disponíveis e execute-o apenas para se certificar de que está tudo funcionando.
+* Crie um projeto novo no Android Studio a partir dos modelos disponíveis e execute-o apenas para se certificar de que está tudo funcionando.
 
 ###Opcional: Google Play Services (para usar Google Maps, etc)
 O Sneer roda sem o Google Play Services. Se precisar usá-lo, [[siga estas instruções|Usando Google Play Services (Google Maps, etc)]].
