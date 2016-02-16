@@ -1,5 +1,5 @@
 ###Android Studio
-* Baixe e instale o [Oracle JDK version 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Não use OpenJDK porque o Android Studio ficará muito lento e buggy.
+* Baixe e instale o [Oracle JDK version 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Não use OpenJDK porque o Android Studio ficará muito lento e instável.
 * [Defina a variável de ambiente JAVA_HOME](https://www.google.com.br/search?q=java_home+setting).
 * Importante para usuários Linux: Quando definir as variáveis de ambiente, use [variáveis de ambiente system-wide](https://help.ubuntu.com/community/EnvironmentVariables#System-wide_environment_variables).
 * Baixe e instale o [Android Studio](http://developer.android.com/sdk/index.html) incluindo o Android SDK.
