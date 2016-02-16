@@ -15,7 +15,7 @@
            ANDROID_HOME=<Android SDK install path>
            PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
 
-###Android Emulator
+###Emulator de Android
 
 * Instale o emulador [Genymotion](https://www.genymotion.com/#!/download). É mais fácil de usar e trabalha melhor do que os Android Virtual Devices (AVDs) incluídos no Android Studio.
 
@@ -25,5 +25,5 @@
 
 * Crie um novo, vazio Android Studio app project a partir dos templates disponíveis e execute-o apenas para se certificar de que está tudo funcionando.
 
-###Opicional: Google Play Services como Maps
+###Opcional: Google Play Services (para usar Google Maps, etc)
 O Sneer roda sem o Google Play Services. Se você quer utilizar um aplicativo utilizando-os, siga [[Siga estas instruções|Usando Google Play Services como Maps]].
