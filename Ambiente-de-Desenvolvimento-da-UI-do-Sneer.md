@@ -1,6 +1,6 @@
 Esta página mostra como desenvolver e fazer mudanças no app principal do Sneer. É apenas para o desenvolvimento da UI e usa uma simulação para popular listas e mostrar conteúdo. Dê uma olhada nas classes ConversationListSim e ActionBusSim. Você pode alterá-lo ou criar seu próprio sim.
 
-Se você quer desenvolver para o core do Sneer vá para o [[Ambiente de Desenvolvimento do Núcleo]].
+Se você quer desenvolver para o core do Sneer vá para o [[Ambiente de Desenvolvimento do core]].
 
 ###Android Studio
 * Por favor certifique-se de seguir nosso tutorial de instalação [[Ambiente de Desenvolvimento Android]].
