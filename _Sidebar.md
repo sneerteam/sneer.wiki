@@ -14,7 +14,7 @@ Português (pt-BR)
 - [[Início]]
 - [[Ambiente de Desenvolvimento Android]]
 - [[Ambiente de Desenvolvimento do core]]
-- [[Ambiente de Desenvolvimento da UI Principal]]
+- [[Ambiente de Desenvolvimento da UI do Sneer]]
 - [[PartnerSessions API]]
 - [[API do Sneer]]
 - [[Aplicativos Sneer]]
