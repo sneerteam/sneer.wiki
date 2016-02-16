@@ -3,7 +3,7 @@
 
 ###Android SDK Build Tools
 * Abra o SDK Manager utilizando o botão do menu no Android Studio
-* Selecione e instale a revisão 22.0.1 do "Android SDK Build-tools";
+* Selecione e instale a revisão 23.0.1 do "Android SDK Build-tools";
 
 ###Leiningen
 * Instale-o aqui: http://leiningen.org/#install
