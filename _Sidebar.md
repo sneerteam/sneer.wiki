@@ -13,7 +13,7 @@ English
 Português (pt-BR)
 - [[Início]]
 - [[Ambiente de Desenvolvimento Android]]
-- [[Ambiente de Desenvolvimento do Núcleo]]
+- [[Ambiente de Desenvolvimento do core]]
 - [[Ambiente de Desenvolvimento da UI Principal]]
 - [[PartnerSessions API]]
 - [[API do Sneer]]
