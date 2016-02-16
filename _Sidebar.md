@@ -20,4 +20,4 @@ Português (pt-BR)
 - [[Aplicativos Sneer]]
 - [[Então Você Quer Ajudar]]
 - [[API de Mensagens de Texto]]
-- [[Usando Google Play Services como Maps]]
+- [[Usando Google Play Services (Google Maps, etc)]]
