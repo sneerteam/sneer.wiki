@@ -9,7 +9,7 @@ Create or open the Android app you wish to enhance with sovereign features.
 API 16 (Android 4.1) is the minimum level supported by Sneer.
 
 ###AndroidManifest.xml File
-Add this line to the application section:
+Add this line to the **application** section:
 ```
 <meta-data android:name="SneerApp" android:value=""/>
 ```
