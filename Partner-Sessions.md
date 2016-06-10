@@ -41,6 +41,7 @@ PartnerSession.join(...) returns a PartnerSession. In the example above, it is k
 session.send(object);
 ```
 You can send Strings, Integers, Longs, arrays, Maps, and Lists.
+Do not call send() from an activity's onCreate method or it will freeze.
 
 ###Handling Messages
 ```
