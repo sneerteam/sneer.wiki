@@ -25,7 +25,7 @@ Make sure all activities to be launched within Sneer conversations look like thi
 
 ### APIs
 Choose what you want each Activity to do:
-- Send [Text Messages](Text Message API)
+- Send [[Text Messages|Text Message API]]
 - Host interactive [[Partner Sessions]]
 
 ### Run
